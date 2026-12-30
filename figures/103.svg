@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>DGX Rubin NVL8 的整机规格与机柜容量</title><desc>八卡服务器、机柜与扩展单元分别计数。跨服务器使用计算网络，图中的星号是台数乘以八。</desc>
+<rect x="0" y="0" width="1120" height="470" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 103</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">DGX Rubin NVL8 的整机规格与机柜容量</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">计数范围</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">每个范围的构成</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">通信或供电</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">八卡服务器</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 Xeon + 8 Rubin</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">NVLink 6 · 24 TB/s</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">计算网络</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">8 张 ConnectX-9</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">每张 800 Gb/s</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">存储与管理</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">1 个 BlueField-4</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2 × 400 Gb/s</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MGX 机柜</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">最多 8 台 · 64 颗 GPU*</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">N+N · 220 kW</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">SuperPOD 扩展单元</text>
+<path d="M358 376H380M375 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">72 台 · 576 颗 GPU*</text>
+<path d="M738 376H760M755 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">跨机 InfiniBand</text>
+<text x="22" y="441" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://docs.nvidia.com/dgx/dgxrubin-nvl8-user-guide" target="_blank" rel="noopener noreferrer"><title>DGX Rubin NVL8 系统用户指南</title>
+<text x="75" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N42]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/dgx-rubin-nvl8/" target="_blank" rel="noopener noreferrer"><title>DGX Rubin NVL8 产品规格</title>
+<text x="140" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N43]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-rubinx86/latest/dgx-superpod-components.html" target="_blank" rel="noopener noreferrer"><title>基于 DGX Rubin NVL8 的 SuperPOD 参考架构</title>
+<text x="205" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N46]</text>
+</a>
+<text x="1096" y="441" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

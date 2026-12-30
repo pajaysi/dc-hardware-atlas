@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Rubin 的四卡、八卡与整柜配置</title><desc>按系统物理核总数均摊。四卡 NVL4 与 NVL72 中的一块计算托盘虽然配比相同，GPU 的互联范围不同。</desc>
+<rect x="0" y="0" width="1120" height="470" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 102</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">Rubin 的四卡、八卡与整柜配置</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">具体型号</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">主机和加速器</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">每 GPU 物理核数</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">HGX Vera Rubin NVL8</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">1 Vera + 8 Rubin</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">88 ÷ 8 = 11*</text>
+<rect x="778" y="147" width="79" height="4" rx="2" fill="#2c6c94" stroke="none"/>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">DGX Rubin NVL8</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 Xeon + 8 Rubin</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">128 ÷ 8 = 16*</text>
+<rect x="778" y="209" width="115" height="4" rx="2" fill="#2c6c94" stroke="none"/>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera Rubin NVL4</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 Vera + 4 Rubin</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">176 ÷ 4 = 44*</text>
+<rect x="778" y="271" width="316" height="4" rx="2" fill="#2c6c94" stroke="none"/>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera Rubin NVL72</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">36 Vera + 72 Rubin</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">3168 ÷ 72 = 44*</text>
+<rect x="778" y="333" width="316" height="4" rx="2" fill="#2c6c94" stroke="none"/>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">GB300 NVL72</text>
+<path d="M358 376H380M375 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="18.7" font-weight="565" fill="#006f67" text-anchor="middle">36 Grace + 72 Blackwell Ultra</text>
+<path d="M738 376H760M755 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2592 ÷ 72 = 36*</text>
+<rect x="778" y="395" width="259" height="4" rx="2" fill="#2c6c94" stroke="none"/>
+<text x="22" y="441" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.nvidia.com/en-us/data-center/hgx/" target="_blank" rel="noopener noreferrer"><title>HGX Rubin NVL8 系统与单 GPU 规格</title>
+<text x="75" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N41]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx/dgxrubin-nvl8-user-guide" target="_blank" rel="noopener noreferrer"><title>DGX Rubin NVL8 系统用户指南</title>
+<text x="140" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N42]</text>
+</a>
+<a href="https://www.intel.com/content/www/us/en/products/sku/243691/intel-xeon-6776p-processor-336m-cache-2-30-ghz/specifications.html" target="_blank" rel="noopener noreferrer"><title>Xeon 6776P｜处理器规格</title>
+<text x="205" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[I03]</text>
+</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-vera-rubin-delivers-world-class-supercomputers-for-science" target="_blank" rel="noopener noreferrer"><title>Vera Rubin 科学计算系统</title>
+<text x="270" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N40]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72、Superchip 与 Rubin GPU</title>
+<text x="335" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N23]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/gb300-nvl72/" target="_blank" rel="noopener noreferrer"><title>GB300 NVL72</title>
+<text x="400" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N22]</text>
+</a>
+<text x="1096" y="441" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

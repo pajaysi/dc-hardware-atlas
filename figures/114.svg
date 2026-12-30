@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Helios 500 的主机、加速器和未定参数</title><desc>各行是组件在两代机架中的对应关系。AMD 在 CES 公布工艺与架构方向，在 7 月补充主机和网络代号。</desc>
+<rect x="0" y="0" width="1120" height="470" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 114</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">Helios 500 的主机、加速器和未定参数</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">当前机架</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">下一代的对应部件</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">公开信息</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helios · 2026</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Helios 500 · 2027</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">路线图目标</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">EPYC Venice</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">EPYC Verano</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">LPDDR5X SOCAMM2</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI455X 或 MI450X</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">MI500 系列</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">CDNA 6 · 2 nm · HBM4E</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vulcano、Salina</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Como、Monza</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">具体速率待披露</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">72 颗 GPU</text>
+<path d="M358 376H380M375 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">下一代扩展域</text>
+<path d="M738 376H760M755 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">数量、主机配比待披露</text>
+<text x="22" y="441" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://ir.amd.com/news-events/press-releases/detail/1272/amd-and-its-partners-share-their-vision-for-ai-everywhere-for-everyone-at-ces-2026" target="_blank" rel="noopener noreferrer"><title>CES 2026｜MI440X 与下一代 Instinct MI500</title>
+<text x="75" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A34]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/corporate/events/amd-ces-2026-distribution-deck.pdf#page=22" target="_blank" rel="noopener noreferrer"><title>CES 2026 主题演讲｜下一代 MI500 系列</title>
+<text x="140" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A35]</text>
+</a>
+<a href="https://newsroom.amd.com/documents/2026/07/2a710b7d-c107-4639-8855-fa9366f83967.pdf#page=117" target="_blank" rel="noopener noreferrer"><title>Advancing AI 2026｜EPYC、Instinct 与 Helios 路线图</title>
+<text x="205" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[Z02]</text>
+</a>
+<a href="https://www.amd.com/zh-cn/blogs/2026/a-look-ahead--extending-server-energy-efficiency-with-lpddr5x-me.html" target="_blank" rel="noopener noreferrer"><title>依托 LPDDR5X 内存提升服务器能效</title>
+<text x="270" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[Z03]</text>
+</a>
+<a href="https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/" target="_blank" rel="noopener noreferrer"><title>AMD Advances the Instinct MI400 Series for AI and Scientific Computing</title>
+<text x="335" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A38]</text>
+</a>
+<a href="https://newsroom.amd.com/news/ocp-2026-amd-ceo-lisa-su-keynote-takeaways/" target="_blank" rel="noopener noreferrer"><title>OCP 2026｜AMD 展示 Verano</title>
+<text x="400" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A57]</text>
+</a>
+<text x="1096" y="441" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

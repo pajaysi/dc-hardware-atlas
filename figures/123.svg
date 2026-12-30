@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="346" viewBox="0 0 1120 346" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>复核 MI455X 公告引用的 Rubin 推理成绩</title><desc>公开提交与厂商自测的复现条件不同。星号为按系统吞吐除以 72 的算术均值，此图不做性能排名。</desc>
+<rect x="0" y="0" width="1120" height="346" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 123</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">复核 MI455X 公告引用的 Rubin 推理成绩</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">记录与计数范围</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">报告值或重算值</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">证据类型</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Rubin · preview · 72 卡</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">16435.10* token/s/卡</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">公开结果按 72 卡均摊</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI455X · 10 月内部测试</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">21333 token/s/卡</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">AMD 自测，11 月 12 日公布</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Rubin · available · 72 卡</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">22120.95* token/s/卡</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">11 月 16 日加入的结果</text>
+<text x="22" y="317" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/" target="_blank" rel="noopener noreferrer"><title>AMD Advances the Instinct MI400 Series for AI and Scientific Computing</title>
+<text x="75" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A38]</text>
+</a>
+<a href="https://github.com/mlcommons/inference_results_v6.1/commit/6c295222d03265028369a94d23447ece647142ee" target="_blank" rel="noopener noreferrer"><title>MLPerf Inference v6.1｜补充可用系统成绩</title>
+<text x="140" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A71]</text>
+</a>
+<a href="https://github.com/mlcommons/inference_results_v6.1/blob/6c295222d03265028369a94d23447ece647142ee/closed/NVIDIA/systems/VR200-NVL72_GR200-288GB_aarch64x72_TRT_preview.json" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72｜预览系统申报</title>
+<text x="205" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A72]</text>
+</a>
+<a href="https://github.com/mlcommons/inference_results_v6.1/blob/6c295222d03265028369a94d23447ece647142ee/closed/NVIDIA/results/VR200-NVL72_GR200-288GB_aarch64x72_TRT_preview/deepseek-r1/Offline/performance/result_summary.json" target="_blank" rel="noopener noreferrer"><title>DeepSeek-R1 Offline｜预览版运行摘要</title>
+<text x="270" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A73]</text>
+</a>
+<a href="https://github.com/mlcommons/inference_results_v6.1/blob/6c295222d03265028369a94d23447ece647142ee/closed/NVIDIA/systems/VR200-NVL72_GR200-288GB_aarch64x72_TRT.json" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72｜可用系统申报</title>
+<text x="335" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A74]</text>
+</a>
+<a href="https://github.com/mlcommons/inference_results_v6.1/blob/6c295222d03265028369a94d23447ece647142ee/closed/NVIDIA/results/VR200-NVL72_GR200-288GB_aarch64x72_TRT/deepseek-r1/Offline/performance/result_summary.json" target="_blank" rel="noopener noreferrer"><title>DeepSeek-R1 Offline｜可用版运行摘要</title>
+<text x="400" y="317" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A75]</text>
+</a>
+<text x="1096" y="317" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

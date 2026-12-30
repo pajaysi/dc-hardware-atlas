@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="625" viewBox="0 0 1120 625" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>拆解 Helios 的计算托盘和交换网络</title><desc>AMD 参考设计。四条主机连接通往同一颗 EPYC，每颗 GPU 另有通往交换网络和网卡的独立链路。图中聚合线条表达连接关系，不表示物理线缆数。</desc>
+<rect x="0" y="0" width="1120" height="625" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 118</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">拆解 Helios 的计算托盘和交换网络</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<rect x="20" y="73" width="575" height="478" rx="11" fill="#eff6f7" stroke="none"/>
+<text x="41" y="111" font-size="23" font-weight="680" fill="#183d52" text-anchor="start">计算托盘 × 18</text>
+<text x="575" y="110" font-size="17" font-weight="565" fill="#305f84" text-anchor="end">1 OU / 1 颗 CPU + 4 颗 GPU</text>
+<rect x="42" y="132" width="530" height="74" rx="8" fill="white" stroke="#c5dde0"/>
+<text x="307" y="162" font-size="22" font-weight="615" fill="#183d52" text-anchor="middle">EPYC 9G76    ·    96 个物理核</text>
+<text x="307" y="188" font-size="17" font-weight="520" fill="#305f84" text-anchor="middle">16 × 64 GB DDR5 ECC     /     5 个 E1.S 槽位</text>
+<path d="M106 206V282" stroke="#137e76" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="43" y="280" width="126" height="77" rx="7" fill="#006f67" stroke="none"/>
+<text x="106" y="312" font-size="20" font-weight="615" fill="white" text-anchor="middle">MI455X</text>
+<text x="106" y="338" font-size="17" font-weight="540" fill="white" text-anchor="middle">432 GB</text>
+<path d="M106 357V388" stroke="#305f84" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M73 357V439" stroke="#7e9eae" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M240 206V282" stroke="#137e76" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="177" y="280" width="126" height="77" rx="7" fill="#006f67" stroke="none"/>
+<text x="240" y="312" font-size="20" font-weight="615" fill="white" text-anchor="middle">MI455X</text>
+<text x="240" y="338" font-size="17" font-weight="540" fill="white" text-anchor="middle">432 GB</text>
+<path d="M240 357V388" stroke="#305f84" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M207 357V439" stroke="#7e9eae" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M374 206V282" stroke="#137e76" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="311" y="280" width="126" height="77" rx="7" fill="#006f67" stroke="none"/>
+<text x="374" y="312" font-size="20" font-weight="615" fill="white" text-anchor="middle">MI455X</text>
+<text x="374" y="338" font-size="17" font-weight="540" fill="white" text-anchor="middle">432 GB</text>
+<path d="M374 357V388" stroke="#305f84" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M341 357V439" stroke="#7e9eae" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M508 206V282" stroke="#137e76" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="445" y="280" width="126" height="77" rx="7" fill="#006f67" stroke="none"/>
+<text x="508" y="312" font-size="20" font-weight="615" fill="white" text-anchor="middle">MI455X</text>
+<text x="508" y="338" font-size="17" font-weight="540" fill="white" text-anchor="middle">432 GB</text>
+<path d="M508 357V388" stroke="#305f84" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<path d="M475 357V439" stroke="#7e9eae" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="106" y="222" width="401" height="42" rx="6" fill="#d8f1e9" stroke="none"/>
+<text x="306" y="249" font-size="19" font-weight="615" fill="#006f67" text-anchor="middle">每卡一条主机接口   ·   双向 256 GB/s</text>
+<rect x="43" y="380" width="529" height="37" rx="6" fill="#dce9f5" stroke="none"/>
+<text x="307" y="405" font-size="18" font-weight="615" fill="#305f84" text-anchor="middle">UALoE     每 GPU 36 条链路，双向 3.6 TB/s</text>
+<rect x="43" y="438" width="529" height="86" rx="8" fill="white" stroke="#c5dde0"/>
+<text x="307" y="468" font-size="20" font-weight="615" fill="#183d52" text-anchor="middle">两块 Vulcano 网卡板    ·    机外网络</text>
+<text x="307" y="497" font-size="17" font-weight="540" fill="#305f84" text-anchor="middle">每 GPU 最多 3 × 800 Gb/s    /    Salina 连接前端</text>
+<rect x="628" y="73" width="471" height="478" rx="11" fill="#f1f5fc" stroke="none"/>
+<path d="M578 398H640M635 392l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="650" y="111" font-size="23" font-weight="680" fill="#183d52" text-anchor="start">交换托盘 × 6</text>
+<text x="1076" y="110" font-size="17" font-weight="560" fill="#305f84" text-anchor="end">每个 1 OU</text>
+<rect x="650" y="132" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="155" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">01</text>
+<rect x="718" y="136" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="154" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 1</text>
+<rect x="899" y="136" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="154" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 2</text>
+<rect x="650" y="171" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="194" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">02</text>
+<rect x="718" y="175" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="193" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 3</text>
+<rect x="899" y="175" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="193" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 4</text>
+<rect x="650" y="210" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="233" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">03</text>
+<rect x="718" y="214" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="232" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 5</text>
+<rect x="899" y="214" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="232" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 6</text>
+<rect x="650" y="249" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="272" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">04</text>
+<rect x="718" y="253" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="271" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 7</text>
+<rect x="899" y="253" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="271" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 8</text>
+<rect x="650" y="288" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="311" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">05</text>
+<rect x="718" y="292" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="310" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 9</text>
+<rect x="899" y="292" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="310" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 10</text>
+<rect x="650" y="327" width="428" height="33" rx="5" fill="#dce8f4" stroke="none"/>
+<text x="684" y="350" font-size="16" font-weight="615" fill="#305f84" text-anchor="middle">06</text>
+<rect x="718" y="331" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="804" y="349" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 11</text>
+<rect x="899" y="331" width="173" height="25" rx="4" fill="#305f84" stroke="none"/>
+<text x="985" y="349" font-size="15" font-weight="615" fill="white" text-anchor="middle">交换芯片 12</text>
+<rect x="650" y="380" width="428" height="37" rx="6" fill="#dce9f5" stroke="none"/>
+<text x="864" y="405" font-size="18" font-weight="615" fill="#305f84" text-anchor="middle">12 颗交换芯片，每颗连接全部 72 颗 GPU</text>
+<text x="864" y="454" font-size="20" font-weight="615" fill="#183d52" text-anchor="middle">整柜    18 颗 CPU  /  72 颗 GPU</text>
+<text x="864" y="486" font-size="19" font-weight="615" fill="#006f67" text-anchor="middle">机内双向约 260 TB/s</text>
+<text x="864" y="517" font-size="19" font-weight="615" fill="#305f84" text-anchor="middle">机外双向最高约 43 TB/s</text>
+<text x="22" y="596" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf" target="_blank" rel="noopener noreferrer"><title>Introducing AMD CDNA 5 Architecture</title>
+<text x="75" y="596" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A40]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/accelerators/instinct/amd-instinct-helios-blueprint-brochure.pdf" target="_blank" rel="noopener noreferrer"><title>AMD Helios Rackscale Solution｜An Open Blueprint</title>
+<text x="140" y="596" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A42]</text>
+</a>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9g76.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9G76</title>
+<text x="205" y="596" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A27]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/pensando-business-docs/product-brief/product-brief-amd-pensando-vulcano-800-ai-nic.pdf" target="_blank" rel="noopener noreferrer"><title>Pensando Vulcano 800 AI NIC</title>
+<text x="270" y="596" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A32]</text>
+</a>
+<text x="1096" y="596" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

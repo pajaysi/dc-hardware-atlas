@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从产品代号找到云服务与超算项目</title><desc>云实例、单节点、整柜和多机架项目的资源范围不同。项目资料未写明的 CPU 型号、卡数或实例配额均不从机架参考值补齐。</desc>
+<rect x="0" y="0" width="1120" height="532" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 125</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">从产品代号找到云服务与超算项目</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">公开名称</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">底层设备或方案</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">数据所属层级</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Azure ND MI455X v7</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Helios · MI455X</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">机架配置</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Azure HDv2</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">EPYC 9006 · Venice</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">预览虚拟机</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">OCI Supercluster</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">MI450 系列</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">早期集群计划</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vultr Helios</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">MI455X</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">预订公告</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">LUMI-AI</text>
+<path d="M358 376H380M375 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">MI430X 与 256 核 EPYC</text>
+<path d="M738 376H760M755 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">超算建设项目</text>
+<rect x="20" y="414" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Alice Recoque</text>
+<path d="M358 438H380M375 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="414" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">MI430X 与 256 核 Venice</text>
+<path d="M738 438H760M755 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="414" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">统一计算分区</text>
+<text x="22" y="503" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://techcommunity.microsoft.com/blog/AzureHighPerformanceComputingBlog/from-silicon-to-service-bringing-amd-helios%E2%84%A2-to-azure/4573029" target="_blank" rel="noopener noreferrer"><title>From Silicon to Service｜Bringing AMD Helios to Azure</title>
+<text x="75" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A80]</text>
+</a>
+<a href="https://techcommunity.microsoft.com/blog/azurehighperformancecomputingblog/accelerating-ai-data-processing-hpc-and-agentic-workloads-with-azure-hdv2-virtua/4567877" target="_blank" rel="noopener noreferrer"><title>Azure HDv2 虚拟机预览｜数据处理、高性能计算与智能体</title>
+<text x="140" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A81]</text>
+</a>
+<a href="https://www.oracle.com/apac/news/announcement/ai-world-oracle-and-amd-expand-partnership-to-help-customers-achieve-next-generation-ai-scale-2025-10-14/" target="_blank" rel="noopener noreferrer"><title>Oracle 与 AMD 扩大合作的公告</title>
+<text x="205" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A82]</text>
+</a>
+<a href="https://blogs.vultr.com/amd-instinct-mi455x-gpu-helios-rackscale-solution-ai" target="_blank" rel="noopener noreferrer"><title>Vultr Announces Support for AMD Helios</title>
+<text x="270" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A83]</text>
+</a>
+<a href="https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-deploy-lumi-ai-supercomputer-2026-08-31_en" target="_blank" rel="noopener noreferrer"><title>LUMI-AI 部署合同</title>
+<text x="335" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A84]</text>
+</a>
+<a href="https://www.eurohpc-ju.europa.eu/contract-signed-alice-recoque-europes-new-exascale-supercomputer-2025-11-18_en" target="_blank" rel="noopener noreferrer"><title>Alice Recoque 部署合同</title>
+<text x="400" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A86]</text>
+</a>
+<text x="1096" y="503" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>两款 Helios GPU 的 288 GB 与 432 GB 版本</title><desc>这里对比单 GPU 产品页的峰值。机架规模、主机接口、板卡功率与实际工作负载另列。</desc>
+<rect x="0" y="0" width="1120" height="532" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 116</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">两款 Helios GPU 的 288 GB 与 432 GB 版本</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">单卡资源</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">MI450X</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">MI455X</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">工作组处理器</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">256 WGP · 2400 MHz</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">256 WGP · 2400 MHz</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">HBM4</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">8 栈 · 288 GB</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">12 栈 · 432 GB</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">显存带宽</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">23.3 TB/s</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">23.3 TB/s</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">BF16 矩阵 · 稠密</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">5 PFLOPS</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">5 PFLOPS</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">UALoE 机内 · 双向</text>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">3.6 TB/s</text>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">3.6 TB/s</text>
+<rect x="20" y="414" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">UALink 机外 · 双向</text>
+<rect x="392" y="414" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">600 GB/s</text>
+<rect x="772" y="414" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">600 GB/s</text>
+<text x="22" y="503" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI450X GPUs</title>
+<text x="75" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A23]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI455X GPUs</title>
+<text x="140" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A20]</text>
+</a>
+<a href="https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/" target="_blank" rel="noopener noreferrer"><title>AMD Advances the Instinct MI400 Series for AI and Scientific Computing</title>
+<text x="205" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A38]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/accelerators/instinct/amd-instinct-mi450x-brochure.pdf" target="_blank" rel="noopener noreferrer"><title>Instinct MI450X GPU 产品手册</title>
+<text x="270" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A19]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/accelerators/instinct/amd-instinct-mi455x_brochure.pdf" target="_blank" rel="noopener noreferrer"><title>Instinct MI455X GPU 数据手册</title>
+<text x="335" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A41]</text>
+</a>
+<text x="1096" y="503" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

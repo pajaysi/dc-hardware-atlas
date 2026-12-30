@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>相同 Helios 设计的整机厂差异</title><desc>同一参考设计允许多种整机。表 081a、表 081b 为 HPE 基础记录，下表保留机型、条件和不同资料之间的差异。</desc>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 119</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">相同 Helios 设计的整机厂差异</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">同一 GPU 机柜</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">计算主机与内存</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">整柜供电边界</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">AMD · 白皮书示例</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">每盘 9G76、1 TB 主存</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">以整机配置为准</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">HPE · AMD Helios AI Rack</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">每盘 96 核、16 通道</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">交流 256 kW · 直流 245 kW</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">超微 · SRS-HELIOS-ORW1-M0</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">每盘最高 2 TB 主存</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">交流 235 kW</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Dell · Helios 方案</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">公开 72 颗 MI455X</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">所引发布稿未列</text>
+<text x="22" y="379" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf" target="_blank" rel="noopener noreferrer"><title>Introducing AMD CDNA 5 Architecture</title>
+<text x="75" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A40]</text>
+</a>
+<a href="https://www.hpe.com/int/en/collaterals/collateral.a50014674enw.html" target="_blank" rel="noopener noreferrer"><title>AMD Helios AI Rack by HPE QuickSpecs</title>
+<text x="140" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[S02]</text>
+</a>
+<a href="https://www.supermicro.com/en/products/rack/srs-helios-orw1-m0" target="_blank" rel="noopener noreferrer"><title>SuperServer SRS-HELIOS-ORW1-M0</title>
+<text x="205" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A53]</text>
+</a>
+<a href="https://www.dell.com/en-us/blog/dell-technologies-and-amd-offer-more-ways-to-deploy-ai-from-first-node-to-full-rack/" target="_blank" rel="noopener noreferrer"><title>Dell 与 AMD 扩展 Dell AI Factory</title>
+<text x="270" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A52]</text>
+</a>
+<text x="1096" y="379" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="470" viewBox="0 0 1120 470" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>GB300 与 Vera Rubin 的同规模训练实测</title><desc>两种系统在同一 MLPerf 轮次、同一 GPU 数下的基准耗时，以及主机资源与软件的差异。后两列为并列对比。</desc>
+<rect x="0" y="0" width="1120" height="470" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 108</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">GB300 与 Vera Rubin 的同规模训练实测</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">达标时间 · 1024 GPU</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">GB300 NVL72</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">Vera Rubin NVL72</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">DeepSeek-V3 671B</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">8.03 分钟</text>
+<rect x="398" y="147" width="181" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">4.14 分钟</text>
+<rect x="778" y="147" width="93" height="4" rx="2" fill="#305f84" stroke="none"/>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Qwen 3.5 GRPO</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">13.78 分钟</text>
+<rect x="398" y="209" width="311" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">10.44 分钟</text>
+<rect x="778" y="209" width="236" height="4" rx="2" fill="#305f84" stroke="none"/>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">节点物理核 / GPU</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">36*</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">44*</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">节点主存</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">0.9 TB</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">1.4 TB</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">GRPO 推理后端</text>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">vLLM</text>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">TensorRT-LLM</text>
+<text x="22" y="441" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin 与 GB300 的 MLPerf Training v6.1 对照</title>
+<text x="75" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N71]</text>
+</a>
+<a href="https://github.com/mlcommons/training_results_v6.1/blob/main/NVIDIA/systems/hecate_ngpu1024_ngc26.09_nemo_cudnnv9.26.1.json" target="_blank" rel="noopener noreferrer"><title>MLPerf 6.1 系统申报 · DeepSeek-V3 / Hecate</title>
+<text x="140" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N74]</text>
+</a>
+<a href="https://github.com/mlcommons/training_results_v6.1/blob/main/NVIDIA/systems/theia-jhb_ngpu1024_ngc26.09_nemo_cudnnv9.26.1.json" target="_blank" rel="noopener noreferrer"><title>MLPerf 6.1 系统申报 · DeepSeek-V3 / Theia-jhb</title>
+<text x="205" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N75]</text>
+</a>
+<a href="https://github.com/mlcommons/training_results_v6.1/blob/main/NVIDIA/systems/hecate_ngpu1024_nemo_rl_trtllm.json" target="_blank" rel="noopener noreferrer"><title>MLPerf 6.1 系统申报 · GRPO / Hecate</title>
+<text x="270" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N76]</text>
+</a>
+<a href="https://github.com/mlcommons/training_results_v6.1/blob/main/NVIDIA/systems/theia-jhb_ngpu1024_nemo_rl_vllm.json" target="_blank" rel="noopener noreferrer"><title>MLPerf 6.1 系统申报 · GRPO / Theia-jhb</title>
+<text x="335" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N77]</text>
+</a>
+<a href="https://results.mlcommons.org/training" target="_blank" rel="noopener noreferrer"><title>MLPerf Training 官方结果查询</title>
+<text x="400" y="441" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N83]</text>
+</a>
+<text x="1096" y="441" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

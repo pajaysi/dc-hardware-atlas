@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Vera Rubin NVL72 的托盘、交换与网络</title><desc>计算托盘与交换托盘共同构成 NVL72。跨机架网络独立于柜内 NVLink。</desc>
+<rect x="0" y="0" width="1120" height="540" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 104</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">Vera Rubin NVL72 的托盘、交换与网络</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<rect x="20" y="76" width="534" height="399" rx="12" fill="#edf5f7" stroke="none"/>
+<text x="42" y="112" font-size="23" font-weight="680" fill="#19394e" text-anchor="start">计算托盘 × 18</text>
+<text x="530" y="112" font-size="17" font-weight="530" fill="#456478" text-anchor="end">每托盘 1 个操作系统</text>
+<rect x="40" y="134" width="238" height="260" rx="8" fill="#ffffff" stroke="#c7dce2"/>
+<text x="159" y="165" font-size="18" font-weight="620" fill="#19394e" text-anchor="middle">主处理器模块 1</text>
+<rect x="54" y="181" width="210" height="57" rx="6" fill="#1c455d" stroke="none"/>
+<text x="159" y="217" font-size="20" font-weight="600" fill="white" text-anchor="middle">Vera CPU · 88 核</text>
+<path d="M102 238v83" stroke="#078279" stroke-width="3"/>
+<rect x="54" y="313" width="96" height="60" rx="6" fill="#006f67" stroke="none"/>
+<text x="102" y="348" font-size="20" font-weight="650" fill="white" text-anchor="middle">Rubin</text>
+<path d="M216 238v83" stroke="#078279" stroke-width="3"/>
+<rect x="168" y="313" width="96" height="60" rx="6" fill="#006f67" stroke="none"/>
+<text x="216" y="348" font-size="20" font-weight="650" fill="white" text-anchor="middle">Rubin</text>
+<rect x="69" y="256" width="180" height="35" rx="6" fill="#e4f5f0" stroke="none"/>
+<text x="159" y="280" font-size="18" font-weight="660" fill="#006f67" text-anchor="middle">NVLink-C2C</text>
+<rect x="289" y="134" width="238" height="260" rx="8" fill="#ffffff" stroke="#c7dce2"/>
+<text x="408" y="165" font-size="18" font-weight="620" fill="#19394e" text-anchor="middle">主处理器模块 2</text>
+<rect x="303" y="181" width="210" height="57" rx="6" fill="#1c455d" stroke="none"/>
+<text x="408" y="217" font-size="20" font-weight="600" fill="white" text-anchor="middle">Vera CPU · 88 核</text>
+<path d="M351 238v83" stroke="#078279" stroke-width="3"/>
+<rect x="303" y="313" width="96" height="60" rx="6" fill="#006f67" stroke="none"/>
+<text x="351" y="348" font-size="20" font-weight="650" fill="white" text-anchor="middle">Rubin</text>
+<path d="M465 238v83" stroke="#078279" stroke-width="3"/>
+<rect x="417" y="313" width="96" height="60" rx="6" fill="#006f67" stroke="none"/>
+<text x="465" y="348" font-size="20" font-weight="650" fill="white" text-anchor="middle">Rubin</text>
+<rect x="318" y="256" width="180" height="35" rx="6" fill="#e4f5f0" stroke="none"/>
+<text x="408" y="280" font-size="18" font-weight="660" fill="#006f67" text-anchor="middle">NVLink-C2C</text>
+<text x="287" y="438" font-size="21" font-weight="630" fill="#19394e" text-anchor="middle">每托盘 2 颗 CPU · 4 颗 GPU</text>
+<path d="M565 273H622M617 267l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="594" y="248" font-size="16" font-weight="620" fill="#006f67" text-anchor="middle">NVLink</text>
+<rect x="636" y="76" width="462" height="399" rx="12" fill="#f1f5fc" stroke="none"/>
+<text x="659" y="112" font-size="23" font-weight="680" fill="#19394e" text-anchor="start">交换托盘 × 9</text>
+<text x="1074" y="112" font-size="17" font-weight="550" fill="#456478" text-anchor="end">每托盘 4 颗 NVSwitch</text>
+<rect x="660" y="136" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="152" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">01</text>
+<rect x="716" y="140" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="140" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="140" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="140" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="162" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="178" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">02</text>
+<rect x="716" y="166" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="166" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="166" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="166" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="188" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="204" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">03</text>
+<rect x="716" y="192" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="192" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="192" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="192" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="214" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="230" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">04</text>
+<rect x="716" y="218" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="218" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="218" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="218" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="240" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="256" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">05</text>
+<rect x="716" y="244" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="244" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="244" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="244" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="266" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="282" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">06</text>
+<rect x="716" y="270" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="270" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="270" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="270" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="292" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="308" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">07</text>
+<rect x="716" y="296" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="296" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="296" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="296" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="318" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="334" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">08</text>
+<rect x="716" y="322" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="322" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="322" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="322" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="660" y="344" width="414" height="22" rx="4" fill="#dce7f2" stroke="none"/>
+<text x="687" y="360" font-size="14" font-weight="650" fill="#19394e" text-anchor="middle">09</text>
+<rect x="716" y="348" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="805" y="348" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="894" y="348" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<rect x="983" y="348" width="80" height="14" rx="2" fill="#326584" stroke="none"/>
+<text x="867" y="405" font-size="22" font-weight="680" fill="#19394e" text-anchor="middle">72 颗 GPU · 一个 NVLink 域</text>
+<text x="867" y="439" font-size="18" font-weight="610" fill="#305f84" text-anchor="middle">整柜 216 TB/s · 每 GPU 3 TB/s</text>
+<text x="22" y="511" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72、Superchip 与 Rubin GPU</title>
+<text x="75" y="511" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N23]</text>
+</a>
+<a href="https://docs.nvidia.com/dccpu/vera-mn-perf-tuning-guide/system.html" target="_blank" rel="noopener noreferrer"><title>Understanding Your Vera-Rubin NVL72 System</title>
+<text x="140" y="511" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N05]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx/dgxvr-user-guide/hardware.html" target="_blank" rel="noopener noreferrer"><title>DGX Vera Rubin NVL72 硬件指南</title>
+<text x="205" y="511" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N48]</text>
+</a>
+<a href="https://docs.nvidia.com/reference-architectures/vera-rubin-nvl72-ai-factory/system-hardware" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72 参考架构</title>
+<text x="270" y="511" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N26]</text>
+</a>
+<a href="https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf#page=8" target="_blank" rel="noopener noreferrer"><title>Vera Rubin 平台技术数据表</title>
+<text x="335" y="511" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N62]</text>
+</a>
+<text x="1096" y="511" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

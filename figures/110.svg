@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="656" viewBox="0 0 1120 656" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从 EPYC、Instinct 到两条机架产品线</title><desc>左列按信息披露月份排序。右列中的目标年份不等于上市月份。产品家族从表 016a、表 018a 延续至此。</desc>
+<rect x="0" y="0" width="1120" height="656" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 110</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">从 EPYC、Instinct 到两条机架产品线</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="28" y="88" font-size="18" font-weight="630" fill="#557480" text-anchor="start">事件月份</text>
+<text x="304.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">公开对象</text>
+<text x="639.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">所在层级或配置</text>
+<text x="964.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">用途或状态</text>
+<text x="28" y="136" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.01</text>
+<rect x="135" y="122" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="104" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI440X</text>
+<path d="M458 128H478M473 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="104" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">企业八卡方案</text>
+<path d="M796 128H816M811 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="104" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">CES 披露，供货待核</text>
+<text x="28" y="198" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.07</text>
+<rect x="135" y="184" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="166" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI455X</text>
+<path d="M458 190H478M473 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="166" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">432 GB HBM4</text>
+<path d="M796 190H816M811 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="166" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">Helios 首发配置</text>
+<text x="28" y="260" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.07</text>
+<rect x="135" y="246" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="228" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI500 系列</text>
+<path d="M458 252H478M473 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="228" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Verano 与 Helios 500</text>
+<path d="M796 252H816M811 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="228" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">规划 2027 年</text>
+<text x="28" y="322" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.07</text>
+<rect x="135" y="308" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="290" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Zen 7 家族</text>
+<path d="M458 314H478M473 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="290" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Florence 等三个代号</text>
+<path d="M796 314H816M811 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="290" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">规划 2028 年</text>
+<text x="28" y="384" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.10</text>
+<rect x="135" y="370" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="352" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion</text>
+<path d="M458 376H478M473 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="352" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">CPU 或 CPU 加 MI350P</text>
+<path d="M796 376H816M811 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="352" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">智能体执行与推理</text>
+<text x="28" y="446" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.11</text>
+<rect x="135" y="432" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="414" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">MI450X</text>
+<path d="M458 438H478M473 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="414" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">288 GB HBM4</text>
+<path d="M796 438H816M811 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="414" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">Helios 新增选项</text>
+<text x="28" y="508" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.12</text>
+<rect x="135" y="494" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="476" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="507" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helios by HPE</text>
+<path d="M458 500H478M473 494l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="476" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="507" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">72 颗 MI455X</text>
+<path d="M796 500H816M811 494l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="476" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="507" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">整柜出货</text>
+<text x="28" y="570" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.12</text>
+<rect x="135" y="556" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="538" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="569" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">EPYC 9006 SP8</text>
+<path d="M458 562H478M473 556l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="538" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="569" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">主流企业服务器</text>
+<path d="M796 562H816M811 556l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="538" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="569" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">CPU 投产</text>
+<text x="22" y="627" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://ir.amd.com/news-events/press-releases/detail/1272/amd-and-its-partners-share-their-vision-for-ai-everywhere-for-everyone-at-ces-2026" target="_blank" rel="noopener noreferrer"><title>CES 2026｜MI440X 与下一代 Instinct MI500</title>
+<text x="75" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A34]</text>
+</a>
+<a href="https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/" target="_blank" rel="noopener noreferrer"><title>AMD Advances the Instinct MI400 Series for AI and Scientific Computing</title>
+<text x="140" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A38]</text>
+</a>
+<a href="https://newsroom.amd.com/documents/2026/07/2a710b7d-c107-4639-8855-fa9366f83967.pdf#page=117" target="_blank" rel="noopener noreferrer"><title>Advancing AI 2026｜EPYC、Instinct 与 Helios 路线图</title>
+<text x="205" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[Z02]</text>
+</a>
+<a href="https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/" target="_blank" rel="noopener noreferrer"><title>Introducing AMD Helion｜Agentic AI Compute at Rack Scale</title>
+<text x="270" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A56]</text>
+</a>
+<a href="https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/" target="_blank" rel="noopener noreferrer"><title>AMD 与 HPE 的机架及企业系统进展</title>
+<text x="335" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A50]</text>
+</a>
+<a href="https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html" target="_blank" rel="noopener noreferrer"><title>AMD EPYC 9006 SP8 Server CPUs Now in Production</title>
+<text x="400" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A62]</text>
+</a>
+<a href="https://www.hpe.com/int/en/collaterals/collateral.a50014674enw.html" target="_blank" rel="noopener noreferrer"><title>AMD Helios AI Rack by HPE QuickSpecs</title>
+<text x="465" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[S02]</text>
+</a>
+<text x="1096" y="627" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>用托盘料号区分同核数 CPU 的 I/O 配置</title><desc>图中列出单 CPU 的标称值。双路系统会占用部分链路用于插槽间通信，主机实际可接入的设备还取决于整机布线。</desc>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 113</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">用托盘料号区分同核数 CPU 的 I/O 配置</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">每插槽配置</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">理论内存带宽</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">示例 CPU 的 PCIe 6.0</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">SP7 · 16 通道 RDIMM</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">DDR5-8000 · 1024 GB/s</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">9G76 · 96 条</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">SP7 · 16 通道 MRDIMM</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">12800 MT/s · 1638 GB/s</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">9996 · 96 条</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">SP8 · 8 通道 RDIMM</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">DDR5-8000 · 512 GB/s</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">9646 · 128 条</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">SP8 · 8 通道 MRDIMM</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">12800 MT/s · 819.2 GB/s</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">9746 · 128 条</text>
+<text x="22" y="379" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9g76.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9G76</title>
+<text x="75" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A27]</text>
+</a>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9996.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9996</title>
+<text x="140" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A29]</text>
+</a>
+<a href="https://docs.amd.com/api/khub/documents/erxSLln6OQx26yZNNjGVzw/content" target="_blank" rel="noopener noreferrer"><title>EPYC 9006 Series Server CPUs Architecture Overview</title>
+<text x="205" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A05]</text>
+</a>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9746.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9746｜SP8 处理器规格</title>
+<text x="270" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[J11]</text>
+</a>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9646.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9646｜SP8 处理器规格</title>
+<text x="335" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[J12]</text>
+</a>
+<a href="https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html" target="_blank" rel="noopener noreferrer"><title>AMD EPYC 9006 SP8 Server CPUs Now in Production</title>
+<text x="400" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A62]</text>
+</a>
+<text x="1096" y="379" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

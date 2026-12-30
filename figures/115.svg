@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>MI400 系列的四个型号与三种系统形态</title><desc>型号后一位的大小不能直接代表双精度性能。MI440X 的公开形态来自 CES，当前系列页示例为另外三个型号。</desc>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 115</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">MI400 系列的四个型号与三种系统形态</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">具体型号</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">单卡显存</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">已披露的系统形态</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Instinct MI430X</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">432 GB HBM4</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">四卡直连 HPC 节点</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Instinct MI440X</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">本次未查到单卡数值</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">CES 展示企业八卡方案</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Instinct MI450X</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">288 GB HBM4</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">Helios · 72 颗 GPU</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Instinct MI455X</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">432 GB HBM4</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">Helios · 72 颗 GPU</text>
+<text x="22" y="379" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://ir.amd.com/news-events/press-releases/detail/1272/amd-and-its-partners-share-their-vision-for-ai-everywhere-for-everyone-at-ces-2026" target="_blank" rel="noopener noreferrer"><title>CES 2026｜MI440X 与下一代 Instinct MI500</title>
+<text x="75" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A34]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/corporate/events/amd-ces-2026-distribution-deck.pdf#page=22" target="_blank" rel="noopener noreferrer"><title>CES 2026 主题演讲｜下一代 MI500 系列</title>
+<text x="140" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A35]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI400 系列产品组合</title>
+<text x="205" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A36]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi430x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI430X GPUs</title>
+<text x="270" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A37]</text>
+</a>
+<a href="https://newsroom.amd.com/news/amd-advances-instinct-mi400-series-ai-scientific-computing/" target="_blank" rel="noopener noreferrer"><title>AMD Advances the Instinct MI400 Series for AI and Scientific Computing</title>
+<text x="335" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A38]</text>
+</a>
+<a href="https://www.amd.com/en/blogs/2026/exascale-was-the-beginning-amd-instinct--mi430x-gpus.html" target="_blank" rel="noopener noreferrer"><title>Exascale Was the Beginning｜AMD Instinct MI430X GPUs</title>
+<text x="400" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A39]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI455X GPUs</title>
+<text x="465" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A20]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi450x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI450X GPUs</title>
+<text x="530" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A23]</text>
+</a>
+<text x="1096" y="379" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

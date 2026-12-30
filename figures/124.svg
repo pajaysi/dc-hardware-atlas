@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同为 72 颗 GPU，主机与显存怎样配比</title><desc>只比较两个具体参考配置。核数均摊无关单核性能。主机传输行按方向对称、共享均分推算，不能当作厂商实测。</desc>
+<rect x="0" y="0" width="1120" height="532" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 124</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">同为 72 颗 GPU，主机与显存怎样配比</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">每个四卡托盘</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">Helios · MI455X</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">Vera Rubin NVL72</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">主机</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">1 × EPYC 9G76</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2 × Vera</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">物理核数</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">96</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">176</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">平均物理核 / GPU</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">24*</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">44*</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每卡 HBM4</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">432 GB</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">288 GB</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每卡 HBM4 带宽</text>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">23.3 TB/s</text>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">19.2 TB/s</text>
+<rect x="20" y="414" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每卡 H2D 对称均分上限</text>
+<rect x="392" y="414" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">128 GB/s*</text>
+<rect x="772" y="414" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">450 GB/s*</text>
+<text x="22" y="503" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf" target="_blank" rel="noopener noreferrer"><title>Introducing AMD CDNA 5 Architecture</title>
+<text x="75" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A40]</text>
+</a>
+<a href="https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html" target="_blank" rel="noopener noreferrer"><title>Instinct MI455X GPUs</title>
+<text x="140" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A20]</text>
+</a>
+<a href="https://www.amd.com/en/products/processors/server/epyc/9006-series/amd-epyc-9g76.html" target="_blank" rel="noopener noreferrer"><title>EPYC 9G76</title>
+<text x="205" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A27]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72、Superchip 与 Rubin GPU</title>
+<text x="270" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N23]</text>
+</a>
+<a href="https://docs.nvidia.com/dccpu/vera-mn-perf-tuning-guide/system.html" target="_blank" rel="noopener noreferrer"><title>Understanding Your Vera-Rubin NVL72 System</title>
+<text x="335" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N05]</text>
+</a>
+<a href="https://docs.nvidia.com/dccpu/vera-perf-tuning-guide/vera-cpu-and-superchip.html" target="_blank" rel="noopener noreferrer"><title>The NVIDIA Vera CPU and NVIDIA Vera Rubin</title>
+<text x="400" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N02]</text>
+</a>
+<text x="1096" y="503" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从芯粒、波前到 MI455X 的空间分区</title><desc>纵向按层级阅读。FCD 保存缓存资源，XCD 承担计算。芯粒间的物理设计以白皮书图 8 为准。</desc>
+<rect x="0" y="0" width="1120" height="532" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 117</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">从芯粒、波前到 MI455X 的空间分区</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">物理层级</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">每级资源</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">数据通路</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">一颗 MI455X</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">8 XCD、2 IOD、2 FCD</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">12 栈 HBM4 · 432 GB</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每个 FCD</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">96 个 1 MB L2 块</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">27 TB/s · 全卡 54 TB/s</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每个 XCD</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 个着色器引擎</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">共 32 个活动 WGP</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每个着色器引擎</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">16 WGP</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">工作组集群与多播</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每个 WGP</text>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">4 SIMD32、4 标量单元</text>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">320 KB LDS、64 KB 向量缓存</text>
+<rect x="20" y="414" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">每个 SIMD</text>
+<rect x="392" y="414" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">32 条通道</text>
+<rect x="772" y="414" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">Wave32</text>
+<text x="22" y="503" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf" target="_blank" rel="noopener noreferrer"><title>Introducing AMD CDNA 5 Architecture</title>
+<text x="75" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A40]</text>
+</a>
+<a href="https://rocm.blogs.amd.com/software-tools-optimization/hipkittens-gemm-ladder/README.html" target="_blank" rel="noopener noreferrer"><title>An Educational GEMM Ladder for Helios GPUs</title>
+<text x="140" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A45]</text>
+</a>
+<a href="https://rocm.blogs.amd.com/software-tools-optimization/triton-gluon-multicast/README.html" target="_blank" rel="noopener noreferrer"><title>Accelerating GEMM with Multicast on MI455X</title>
+<text x="205" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A46]</text>
+</a>
+<text x="1096" y="503" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

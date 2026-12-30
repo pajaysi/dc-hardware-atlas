@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="532" viewBox="0 0 1120 532" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Helion 的 CPU 机柜和混合推理机柜</title><desc>不同机柜优化的资源不同。智能体沙箱可能受 CPU、内存、工具等待与推理队列共同制约。图中数字不表示可同时在线的智能体数量。</desc>
+<rect x="0" y="0" width="1120" height="532" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 121</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">Helion 的 CPU 机柜和混合推理机柜</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">参考配置</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">CPU 资源</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">机柜内的推理位置</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion Liquid · 48 OU</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">36864 核</text>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">纯 CPU 机架</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion Liquid · 44 OU</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">32768 核</text>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">纯 CPU 机架</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion Air · 400 W</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">16384 核</text>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">纯 CPU 机架</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion Air · 600 W</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">8192 核</text>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">纯 CPU 机架</text>
+<rect x="20" y="352" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helion Air Inference</text>
+<rect x="392" y="352" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">12288 核</text>
+<rect x="772" y="352" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">两台独立八卡服务器</text>
+<rect x="20" y="414" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Helios · MI455X</text>
+<rect x="392" y="414" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="445" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">18 颗主机 CPU</text>
+<rect x="772" y="414" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">一个 72 卡互联域</text>
+<text x="22" y="503" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://www.amd.com/en/products/rackscale-solutions/helion.html" target="_blank" rel="noopener noreferrer"><title>AMD Helion Agentic AI Rack</title>
+<text x="75" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A55]</text>
+</a>
+<a href="https://newsroom.amd.com/news/open-rack-blueprint-scale-agentic-ai/" target="_blank" rel="noopener noreferrer"><title>Introducing AMD Helion｜Agentic AI Compute at Rack Scale</title>
+<text x="140" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A56]</text>
+</a>
+<a href="https://www.amd.com/content/dam/amd/en/documents/products/technologies/cdna/amd-cdna5-whitepaper.pdf" target="_blank" rel="noopener noreferrer"><title>Introducing AMD CDNA 5 Architecture</title>
+<text x="205" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A40]</text>
+</a>
+<a href="https://newsroom.amd.com/documents/2026/11/84f4476b-f064-4f0f-957c-fe484853e178.pdf#page=3" target="_blank" rel="noopener noreferrer"><title>AMD 2026 年第三季度业绩说明会发言稿</title>
+<text x="270" y="503" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A49]</text>
+</a>
+<text x="1096" y="503" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

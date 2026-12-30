@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>同一张 MI455X，为何有不同的加速比</title><desc>DeepSeek-V4-Flash 在两代硬件各用一颗 GPU。每格为满足左列交互要求时 MI455X 与 MI355X 的每卡总吞吐之比，采用发布期软硬件。</desc>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 122</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">同一张 MI455X，为何有不同的加速比</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">AMD</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">每用户最低速率</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">输入 1024 · 输出 1024</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">输入 1024 · 输出 8192</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">20 token/s</text>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2.47×</text>
+<rect x="398" y="147" width="24" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2.79×</text>
+<rect x="778" y="147" width="26" height="4" rx="2" fill="#305f84" stroke="none"/>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">40 token/s</text>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">7.44×</text>
+<rect x="398" y="209" width="71" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">5.30×</text>
+<rect x="778" y="209" width="49" height="4" rx="2" fill="#305f84" stroke="none"/>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">60 token/s</text>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">14.79×</text>
+<rect x="398" y="271" width="142" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">17.74×</text>
+<rect x="778" y="271" width="165" height="4" rx="2" fill="#305f84" stroke="none"/>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">80 token/s</text>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">30.46×</text>
+<rect x="398" y="333" width="292" height="4" rx="2" fill="#006f67" stroke="none"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">33.52×</text>
+<rect x="778" y="333" width="312" height="4" rx="2" fill="#305f84" stroke="none"/>
+<text x="22" y="379" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://rocm.blogs.amd.com/software-tools-optimization/mi455x-vs-mi355x/README.html" target="_blank" rel="noopener noreferrer"><title>MI455X 与 MI355X 推理对比的测试条件</title>
+<text x="75" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[A47]</text>
+</a>
+<text x="1096" y="379" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

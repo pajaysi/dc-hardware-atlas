@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="656" viewBox="0 0 1120 656" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>从 Rubin 芯片到整柜和云实例</title><desc>按事件时间排列平台与典型系统。横向箭头依次表示包含的硬件和部署用途。</desc>
+<rect x="0" y="0" width="1120" height="656" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 101</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">从 Rubin 芯片到整柜和云实例</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<text x="28" y="88" font-size="18" font-weight="630" fill="#557480" text-anchor="start">事件月份</text>
+<text x="304.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">产品系列</text>
+<text x="639.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">组合关系</text>
+<text x="964.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">应用与部署</text>
+<text x="28" y="136" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.01</text>
+<rect x="135" y="122" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="104" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Rubin 平台</text>
+<path d="M458 128H478M473 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="104" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">六类芯片</text>
+<path d="M796 128H816M811 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="104" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">CPU、GPU 与互联</text>
+<text x="28" y="198" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.03</text>
+<rect x="135" y="184" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="166" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera Rubin POD</text>
+<path d="M458 190H478M473 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="166" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">七类芯片</text>
+<path d="M796 190H816M811 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="166" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">五类机架</text>
+<text x="28" y="260" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.06</text>
+<rect x="135" y="246" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="228" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="259" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera Rubin NVL4</text>
+<path d="M458 252H478M473 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="228" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 Vera + 4 Rubin</text>
+<path d="M796 252H816M811 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="228" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">四卡科学计算</text>
+<text x="28" y="322" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.08</text>
+<rect x="135" y="308" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="290" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="321" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Groq 3 LPX</text>
+<path d="M458 314H478M473 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="290" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Groq 3 LPU</text>
+<path d="M796 314H816M811 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="290" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">低时延推理</text>
+<text x="28" y="384" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.11</text>
+<rect x="135" y="370" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="352" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="383" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera Rubin NVL72</text>
+<path d="M458 376H478M473 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="352" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="383" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">36 Vera + 72 Rubin</text>
+<path d="M796 376H816M811 370l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="352" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="383" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">整柜交付</text>
+<text x="28" y="446" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.12</text>
+<rect x="135" y="432" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="414" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="445" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">EC2 P7 系列</text>
+<path d="M458 438H478M473 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="414" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="445" font-size="18.7" font-weight="565" fill="#006f67" text-anchor="middle">P7-Rubin 与 P7-VeraRubin</text>
+<path d="M796 438H816M811 432l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="414" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="445" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">云端部署</text>
+<text x="28" y="508" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.12</text>
+<rect x="135" y="494" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="476" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="507" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">Vera RTX PRO</text>
+<path d="M458 500H478M473 494l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="476" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="507" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">Vera + Blackwell</text>
+<path d="M796 500H816M811 494l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="476" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="507" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">智能体与数据处理</text>
+<text x="28" y="570" font-size="19" font-weight="600" fill="#4b687a" text-anchor="start">2026.12</text>
+<rect x="135" y="556" width="11" height="11" rx="5" fill="#168078" stroke="none"/>
+<rect x="158" y="538" width="292" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="304.0" y="569" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">DGX Rubin NVL8</text>
+<path d="M458 562H478M473 556l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="490" y="538" width="298" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="639.0" y="569" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">双路 Xeon + 8 Rubin</text>
+<path d="M796 562H816M811 556l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="538" width="272" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="964.0" y="569" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">八卡服务器</text>
+<text x="22" y="627" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://nvidianews.nvidia.com/news/rubin-platform-ai-supercomputer" target="_blank" rel="noopener noreferrer"><title>Rubin 平台的六种芯片</title>
+<text x="75" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[D07]</text>
+</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-vera-rubin-platform" target="_blank" rel="noopener noreferrer"><title>七类芯片与五类机架</title>
+<text x="140" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N39]</text>
+</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-vera-rubin-delivers-world-class-supercomputers-for-science" target="_blank" rel="noopener noreferrer"><title>Vera Rubin 科学计算系统</title>
+<text x="205" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N40]</text>
+</a>
+<a href="https://blogs.nvidia.com/blog/vera-rubin-lpx-spectrum-x-nvlink-fusion/" target="_blank" rel="noopener noreferrer"><title>Groq 3 LPX 量产及协同推理</title>
+<text x="270" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N55]</text>
+</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72 与 Vera CPU 批量出货</title>
+<text x="335" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N86]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72、Superchip 与 Rubin GPU</title>
+<text x="400" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N23]</text>
+</a>
+<a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/" target="_blank" rel="noopener noreferrer"><title>Amazon EC2 P7 正式可用公告</title>
+<text x="465" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N63]</text>
+</a>
+<a href="https://aws.amazon.com/ec2/instance-types/p7/" target="_blank" rel="noopener noreferrer"><title>EC2 P7-VeraRubin 与 P7-Rubin 技术规格</title>
+<text x="530" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N64]</text>
+</a>
+<a href="https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer" target="_blank" rel="noopener noreferrer"><title>面向智能体的 Vera RTX PRO 服务器</title>
+<text x="595" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N51]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx/dgxrubin-nvl8-user-guide" target="_blank" rel="noopener noreferrer"><title>DGX Rubin NVL8 系统用户指南</title>
+<text x="660" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N42]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx-superpod/reference-architecture/scalable-infrastructure-rubinx86/latest/dgx-superpod-components.html" target="_blank" rel="noopener noreferrer"><title>基于 DGX Rubin NVL8 的 SuperPOD 参考架构</title>
+<text x="725" y="627" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N46]</text>
+</a>
+<text x="1096" y="627" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>

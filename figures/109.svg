@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="408" viewBox="0 0 1120 408" role="img" font-family="Segoe UI, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Hopper、Blackwell 与 Rubin 的主机配比演进</title><desc>横向按相同服务器类型比较。每卡物理核数按该机型主机的物理核总数均摊。</desc>
+<rect x="0" y="0" width="1120" height="408" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="20" y="15" width="86" height="34" rx="5" fill="#153a50" stroke="none"/>
+<text x="63" y="39" font-size="18" font-weight="670" fill="white" text-anchor="middle">图 109</text>
+<text x="122" y="42" font-size="25" font-weight="670" fill="#19394e" text-anchor="start">Hopper、Blackwell 与 Rubin 的主机配比演进</text>
+<text x="1097" y="40" font-size="19" font-weight="660" fill="#42767f" text-anchor="end">NVIDIA</text>
+<text x="185.0" y="88" font-size="19" font-weight="650" fill="#19394e" text-anchor="middle">固定系统形态</text>
+<text x="561.0" y="88" font-size="19" font-weight="650" fill="#006f67" text-anchor="middle">前代主机与配比</text>
+<text x="936.0" y="88" font-size="19" font-weight="650" fill="#305f84" text-anchor="middle">后续主机与配比</text>
+<rect x="20" y="104" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="135" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">DGX 八卡 · Hopper 到 B300</text>
+<path d="M358 128H380M375 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="104" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="135" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 × 56 核 · 每 GPU 14 核*</text>
+<path d="M738 128H760M755 122l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="104" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="135" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2 × 64 核 · 每 GPU 16 核*</text>
+<rect x="20" y="166" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="197" font-size="20" font-weight="625" fill="#19394e" text-anchor="middle">DGX 八卡 · B300 到 Rubin</text>
+<path d="M358 190H380M375 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="166" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="197" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 × 64 核 · 每 GPU 16 核*</text>
+<path d="M738 190H760M755 184l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="166" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="197" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2 × 64 核 · 每 GPU 16 核*</text>
+<rect x="20" y="228" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="259" font-size="19.9" font-weight="625" fill="#19394e" text-anchor="middle">NVL4 · GB200 到 Vera Rubin</text>
+<path d="M358 252H380M375 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="228" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="259" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">2 Grace · 每 GPU 36 核*</text>
+<path d="M738 252H760M755 246l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="228" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="259" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">2 Vera · 每 GPU 44 核*</text>
+<rect x="20" y="290" width="330" height="48" rx="7" fill="#edf3f7" stroke="none"/>
+<text x="185.0" y="321" font-size="19.1" font-weight="625" fill="#19394e" text-anchor="middle">NVL72 · GB300 到 Vera Rubin</text>
+<path d="M358 314H380M375 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="392" y="290" width="338" height="48" rx="7" fill="#e4f5f1" stroke="none"/>
+<text x="561.0" y="321" font-size="20" font-weight="565" fill="#006f67" text-anchor="middle">36 Grace · 每 GPU 36 核*</text>
+<path d="M738 314H760M755 308l7 6-7 6" fill="none" stroke="#7297a7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="772" y="290" width="328" height="48" rx="7" fill="#ecf2fc" stroke="none"/>
+<text x="936.0" y="321" font-size="20" font-weight="625" fill="#305f84" text-anchor="middle">36 Vera · 每 GPU 44 核*</text>
+<text x="22" y="379" font-size="16" font-weight="600" fill="#547182" text-anchor="start">资料</text>
+<a href="https://docs.nvidia.com/dgx/dgxh100-user-guide/introduction-to-dgxh100.html" target="_blank" rel="noopener noreferrer"><title>DGX H100/H200 User Guide</title>
+<text x="75" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N11]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx/dgxb300-user-guide/introduction-to-dgxb300.html" target="_blank" rel="noopener noreferrer"><title>DGX B300 User Guide</title>
+<text x="140" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N13]</text>
+</a>
+<a href="https://www.intel.com/content/www/us/en/products/sku/243691/intel-xeon-6776p-processor-336m-cache-2-30-ghz/specifications.html" target="_blank" rel="noopener noreferrer"><title>Xeon 6776P｜处理器规格</title>
+<text x="205" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[I03]</text>
+</a>
+<a href="https://docs.nvidia.com/dgx/dgxrubin-nvl8-user-guide" target="_blank" rel="noopener noreferrer"><title>DGX Rubin NVL8 系统用户指南</title>
+<text x="270" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N42]</text>
+</a>
+<a href="https://dam-cdn.nvd.orangelogic.com/AssetLink/y441155802qub41q118b2852i557jem5.pdf#page=8" target="_blank" rel="noopener noreferrer"><title>Blackwell 平台数据表</title>
+<text x="335" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N90]</text>
+</a>
+<a href="https://dam-cdn.nvd.orangelogic.com/AssetLink/56p68o47y6f1yucpubl0ump1c0aif422.pdf#page=8" target="_blank" rel="noopener noreferrer"><title>Vera Rubin 平台技术数据表</title>
+<text x="400" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N62]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/gb300-nvl72/" target="_blank" rel="noopener noreferrer"><title>GB300 NVL72</title>
+<text x="465" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N22]</text>
+</a>
+<a href="https://www.nvidia.com/en-us/data-center/vera-rubin-nvl72/" target="_blank" rel="noopener noreferrer"><title>Vera Rubin NVL72、Superchip 与 Rubin GPU</title>
+<text x="530" y="379" font-size="16" font-weight="620" fill="#006f67" text-anchor="start">[N23]</text>
+</a>
+<text x="1096" y="379" font-size="16" font-weight="530" fill="#5f7482" text-anchor="end">数据中心 AI 硬件手册     /     2026.12</text>
+</svg>
