@@ -14,7 +14,6 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
-      actions: write
     steps:
       - name: Check the dedicated signature, approved tree and current main
         shell: bash
@@ -44,7 +43,7 @@ jobs:
               raise SystemExit("Expired request")
           if header[5:7] != ["Publish verified handbook " + main, "-----BEGIN SSH SIGNATURE-----"]:
               raise SystemExit("Missing release intent")
-          permitted = {"index.html", "icon.svg", ".nojekyll", ".github/workflows/pages.yml",
+          permitted = {"index.html", "icon.svg", ".nojekyll", ".github/workflows/verified-pages.yml",
                        ".github/workflows/release-request.yml"} | {f"figures/{i:03}.svg" for i in range(1, 126)}
           entries = {}
           for item in git("ls-tree", "-rz", main).split(b"\0")[:-1]:
@@ -54,18 +53,6 @@ jobs:
               entries[path.decode()] = meta.split()[-1].decode()
           if set(entries) != permitted or git("show", main + ":.nojekyll"):
               raise SystemExit("Unexpected repository contents")
-          if entries[".github/workflows/pages.yml"] != "abb36c22622cf067dc152fa6983ef8686a980d34":
-              raise SystemExit("Review changed Pages workflow before dispatching")
+          if entries[".github/workflows/verified-pages.yml"] != "a488b1862162a2225ae0371f5cc06aff6f52b816":
+              raise SystemExit("Review changed Pages workflow before deploying")
           PY
-          echo "RELEASE_COMMIT=$main" >> "$GITHUB_ENV"
-      - name: Request the existing manual workflow for this revision
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
-          [[ "$head" == "$RELEASE_COMMIT" ]]
-          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/dispatches" \
-            -H "X-GitHub-Api-Version: 2026-03-10" -f ref=main -f 'inputs[runner]=ubuntu-24.04-arm' \
-            --jq '.html_url' >> "$GITHUB_STEP_SUMMARY"
