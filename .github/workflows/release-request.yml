@@ -1,0 +1,71 @@
+name: Verify a signed Pages release request
+
+# A regular branch update never requests a release.
+on: create
+permissions: {}
+
+jobs:
+  request:
+    if: >-
+      github.repository_id == '1518335622' &&
+      github.event.ref_type == 'tag' &&
+      startsWith(github.event.ref, 'pages-request-')
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - name: Check the dedicated signature, approved tree and current main
+        shell: bash
+        env:
+          TAG: ${{ github.event.ref }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^pages-request-[0-9]{14}-[a-f0-9]{12}$ ]]
+          git init -q
+          git fetch -q --depth=1 --no-tags https://github.com/pajaysi/dc-hardware-atlas.git \
+            "refs/tags/$TAG:refs/tags/$TAG" refs/heads/main:refs/remotes/site/main
+          main=$(git rev-parse refs/remotes/site/main)
+          [[ "$TAG" == *"-${main:0:12}" ]]
+          [[ "$(git rev-parse "refs/tags/$TAG^{commit}")" == "$main" ]]
+          [[ "$GITHUB_SHA" == "$main" || "$GITHUB_SHA" == "$(git rev-parse "refs/tags/$TAG")" ]]
+          printf '%s\n' 'publisher namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMJR+LlpFAAId1TUmo/oWwlMp+DZNb2tAv2Bk9Mn0gSj' > "$RUNNER_TEMP/allowed"
+          git -c gpg.ssh.allowedSignersFile="$RUNNER_TEMP/allowed" verify-tag "refs/tags/$TAG"
+          python3 - "$main" "$TAG" <<'PY'
+          import subprocess, sys, time
+          main, tag = sys.argv[1:]
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          header = git("cat-file", "tag", "refs/tags/" + tag).decode().splitlines()
+          if header[:3] != ["object " + main, "type commit", "tag " + tag]:
+              raise SystemExit("Mismatched request")
+          if not -90 <= time.time() - int(header[3].split()[-2]) <= 21600:
+              raise SystemExit("Expired request")
+          if header[5:7] != ["Publish verified handbook " + main, "-----BEGIN SSH SIGNATURE-----"]:
+              raise SystemExit("Missing release intent")
+          permitted = {"index.html", "icon.svg", ".nojekyll", ".github/workflows/pages.yml",
+                       ".github/workflows/release-request.yml"} | {f"figures/{i:03}.svg" for i in range(1, 126)}
+          entries = {}
+          for item in git("ls-tree", "-rz", main).split(b"\0")[:-1]:
+              meta, path = item.split(b"\t", 1)
+              if not meta.startswith(b"100644 blob "):
+                  raise SystemExit("Unexpected file mode")
+              entries[path.decode()] = meta.split()[-1].decode()
+          if set(entries) != permitted or git("show", main + ":.nojekyll"):
+              raise SystemExit("Unexpected repository contents")
+          if entries[".github/workflows/pages.yml"] != "abb36c22622cf067dc152fa6983ef8686a980d34":
+              raise SystemExit("Review changed Pages workflow before dispatching")
+          PY
+          echo "RELEASE_COMMIT=$main" >> "$GITHUB_ENV"
+      - name: Request the existing manual workflow for this revision
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          [[ "$head" == "$RELEASE_COMMIT" ]]
+          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/pages.yml/dispatches" \
+            -H "X-GitHub-Api-Version: 2026-03-10" -f ref=main -f 'inputs[runner]=ubuntu-24.04-arm' \
+            --jq '.html_url' >> "$GITHUB_STEP_SUMMARY"
